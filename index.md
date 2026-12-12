@@ -10,6 +10,12 @@ Some of my projects [p5js unfortunately](https://editor.p5js.org/GodlyHacker666/
 > the greatest way to waste time is pondering how
 > ~ Sun Tzu 
 
+
+## Some of my projects  
+tower defence with genetic algorithm: https://imsoyeehaw.github.io/cepwa4/  
+risk Russian edition: https://github.com/imsoyeehaw/cep-risk  
+more to be added here, still compiling projects.
+
 ## Current endeavours
 making it out alive (survive school)  
 dabbling in programming and cybersecurity  
