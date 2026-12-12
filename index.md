@@ -2,17 +2,19 @@
 ## Welcome 
 ur not supposed to find this but since you did - great job
 ## About me?
-sususamogus is an unemployed lazy person who has nothing productive done at all  
-Listens to ariana grande and one direction  
-Physics and History student (somehow scored higher for biology and chemistry)  
-Games I (used to) play: Roblox, Fortnite, Marvel Rivals, Minecraft, Cities Skylines, Teardown  
+imsoyeehaw is certainly a special individual 
+Listens to ariana grande and twenty one pilots religously   
+PCME student in Dragonboating  
+Games I (used to) play: Roblox, Fortnite, Marvel Rivals, Minecraft, Cities Skylines, F1 26.   
 Some of my projects [p5js unfortunately](https://editor.p5js.org/GodlyHacker666/sketches)    
 > the greatest way to waste time is pondering how
 > ~ Sun Tzu 
 
 ## Current endeavours
 making it out alive (survive school)  
-dabbling in programming  
+dabbling in programming and cybersecurity  
+dragonboating  
+running and cycling  
 active clown  
 maintain strands of my sanity  
 
