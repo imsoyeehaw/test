@@ -10,7 +10,7 @@
 # welcome to sususamogus.com
 
 _where the cringe overloads, the intelligence jumps off and the skill emigrates_  
-Testing profile page: [is this a link?](https://realsususamogus.github.io/test/)
+Testing profile page: [is this a link?](https://imsoyeehaw.github.io/test/)
 
 </header>
 
